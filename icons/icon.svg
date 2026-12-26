@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35207A"/><stop offset=".5" stop-color="#1A1242"/><stop offset="1" stop-color="#0A0920"/></linearGradient>
+    <linearGradient id="text" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#C08BFF"/><stop offset=".5" stop-color="#74A6FF"/><stop offset="1" stop-color="#45F09C"/></linearGradient>
+  </defs>
+  <rect id="Background" width="1024" height="1024" fill="url(#bg)"/>
+  <g id="Sorted" transform="translate(119 602) scale(.873)" fill="none" stroke="url(#text)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+    <path id="S" d="M102 -168 C96 -192 76 -205 54 -205 C26 -205 6 -188 6 -160 C6 -104 108 -122 108 -56 C108 -22 84 0 54 0 C26 0 6 -16 0 -42"/>
+    <circle id="o" cx="237" cy="-65" r="65"/>
+    <path id="r" d="M368 -130 V0 M368 -66 C368 -104 388 -130 418 -129"/>
+    <path id="t" d="M508 -188 V-44 C508 -14 522 0 546 0 M480 -130 H546"/>
+    <g id="e">
+      <path d="M726 -68 C726 -106 700 -130 664 -130 C628 -130 602 -102 602 -65 C602 -26 628 0 668 0 C684 0 696 -4 706 -11"/>
+      <path d="M604 -67 H728" stroke-width="34"/>
+    </g>
+    <path id="d" d="M900 -205 V0 M900 -65 A57 65 0 1 0 786 -65 A57 65 0 1 0 900 -65"/>
+  </g>
+</svg>

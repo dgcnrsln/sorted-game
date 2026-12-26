@@ -1,0 +1,123 @@
+/* Arayüzdeki bütün metinler: [Türkçe, English]. Yeni metinde iki dil de zorunludur. */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.Strings = factory();
+})(this, function () {
+  'use strict';
+
+  const TEXT = {
+    tagline: ['Sıradaki sayıyı bilmeden sırala', 'Sort without knowing what comes next'],
+    language: ['Dil', 'Language'],
+    soundOn: ['Ses Açık', 'Sound On'],
+    soundOff: ['Ses Kapalı', 'Sound Off'],
+    howToPlay: ['Nasıl Oynanır?', 'How to Play'],
+    rule1: ['1 ile 50 arasından farklı sayılar tek tek gelir.', 'Different numbers from 1 to 50 appear one at a time.'],
+    rule2: ['Sayıları yukarıdan aşağıya, küçükten büyüğe yerleştir.', 'Place them from top to bottom, smallest to largest.'],
+    rule3: ['Yerleşen sayı kilitlenir, bir daha taşınamaz.', "A placed number is locked and can't be moved."],
+    rule4: ['Sırayı bozan ilk hamlede oyun biter.', 'The first move that breaks the order ends the game.'],
+    rule5: ['Hedef: bütün kutuları doğru doldur.', 'The goal: fill every box correctly.'],
+    keyboard: ['Klavye: 1–9 tuşları kutuyu seçer, 0 onuncu kutudur.', 'Keyboard: press 1–9 to pick a box, 0 for box ten.'],
+    daily: ['Günün Oyunu', 'Daily Game'],
+    classic: ['Klasik', 'Classic'],
+    easy: ['Kolay', 'Easy'],
+    timed: ['Zamana Karşı', 'Timed'],
+    dailyDetail: ['Herkese aynı 10 sayı, tek hak', 'Same 10 numbers for everyone, one try'],
+    classicDetail: ['10 kutu, süre yok', '10 boxes, no time limit'],
+    easyDetail: ['6 kutu, ısınmak için ideal', '6 boxes, great for warming up'],
+    timedDetail: ['10 kutu, her sayı için 7 saniye', '10 boxes, 7 seconds per number'],
+    dailyResume: ['Kaldığın yerden devam et', 'Pick up where you left off'],
+    dailyDone: ['Bugünkü sonucun: {0}/{1}', "Today's result: {0}/{1}"],
+    dailyNext: ['Yeni oyuna {0}', 'Next game in {0}'],
+    play: ['Oyna', 'Play'],
+    resume: ['Devam Et', 'Continue'],
+    viewResult: ['Sonucu Gör', 'View Result'],
+    streak: ['{0} günlük seri', '{0}-day streak'],
+    stats: ['İstatistikler', 'Statistics'],
+    distribution: ['Sonuç dağılımı', 'Results'],
+    distributionBar: ['{0} doğru: {1} oyun', '{0} correct, games: {1}'],
+    achievements: ['Başarımlar', 'Achievements'],
+    unlocked: ['Kazanıldı', 'Unlocked'],
+    locked: ['Kilitli', 'Locked'],
+    best: ['Rekor', 'Best'],
+    games: ['Oyun', 'Games'],
+    average: ['Ortalama', 'Average'],
+    perfect: ['Kusursuz', 'Perfect'],
+    dayStreak: ['Gün serisi', 'Day streak'],
+    bestStreak: ['En iyi seri', 'Best streak'],
+    correct: ['Doğru', 'Correct'],
+    nextNumber: ['Sıradaki sayı', 'Next number'],
+    gameOver: ['Oyun bitti', 'Game over'],
+    nextIs: ['Sıradaki sayı {0}', 'Next number is {0}'],
+    box: ['Kutu {0}', 'Box {0}'],
+    empty: ['boş', 'empty'],
+    boxCorrect: ['{0}, doğru', '{0}, correct'],
+    boxWrong: ['{0}, yanlış', '{0}, wrong'],
+    msgStart: ['Bir kutu seç', 'Pick a box'],
+    msgCorrect: ['Doğru!', 'Correct!'],
+    msgNoSlot: ['Uygun kutu kalmadı', 'No box fits'],
+    msgLost: ['Sıra bozuldu!', 'Order broken!'],
+    msgTimedOut: ['Süre doldu!', "Time's up!"],
+    msgWon: ['Hepsi tamam!', 'All done!'],
+    won: ['Kusursuz!', 'Perfect!'],
+    lost: ['Yandın!', 'Game Over!'],
+    explainMistake: ['{0} sayısı {1}. kutuya konamazdı: {2}. kutuda {3} var.', "{0} can't go in box {1}: box {2} holds {3}."],
+    explainTimeout: ['{0} sayısını yerleştirmek için süren doldu.', 'You ran out of time to place {0}.'],
+    explainWon: ['Bütün sayılar doğru yerde.', 'Every number is in the right place.'],
+    percent: ['%{0}', '{0}%'],
+    correctOf: ['{0}/{1} doğru', '{0}/{1} correct'],
+    newRecord: ['Yeni rekor!', 'New record!'],
+    playAgain: ['Yeniden Başlat', 'Play Again'],
+    menu: ['Ana Menü', 'Main Menu'],
+    share: ['Paylaş', 'Share'],
+    shareHint: ['Görseli indir veya sonucu metin olarak kopyala.', 'Download the image or copy your result as text.'],
+    download: ['Görseli İndir', 'Download Image'],
+    copy: ['Metni Kopyala', 'Copy Text'],
+    copied: ['Kopyalandı', 'Copied'],
+    copyFailed: ['Kopyalanamadı', "Couldn't copy"],
+    challenge: ['Sen kaç yaparsın?', 'Can you beat me?'],
+    challengeWon: ['Sen de yapabilir misin?', 'Can you do it too?'],
+    leaveTitle: ['Oyundan ayrılmak istiyor musun?', 'Leave this game?'],
+    restartTitle: ['Yeni oyun başlatılsın mı?', 'Start a new game?'],
+    progressLost: ['Bu turdaki ilerlemen silinir.', 'Your progress in this round will be lost.'],
+    leave: ['Ayrıl', 'Leave'],
+    newGame: ['Yeni Oyun', 'New Game'],
+    cancel: ['Vazgeç', 'Cancel'],
+    close: ['Kapat', 'Close'],
+    privacy: ['Gizlilik', 'Privacy'],
+    privacy1: ['Hesap, reklam ve izleme yoktur. Oyun hiçbir kişisel verini toplamaz.', 'No accounts, ads or tracking. The game collects no personal data.'],
+    privacy2: ['İlerlemen, dil ve ses seçimin yalnızca bu tarayıcıda saklanır. Tarayıcı verilerini silersen onlar da silinir.', 'Your progress, language and sound choices stay in this browser only. Clearing browser data removes them.'],
+    sevenCorrect: ['Isınıyorum', 'Warming Up'],
+    sevenCorrectDetail: ['10 kutuluk bir oyunda 7 doğru yap', 'Get 7 correct in a 10-box game'],
+    nineCorrect: ['Kıl Payı', 'So Close'],
+    nineCorrectDetail: ['10 kutuluk bir oyunda 9 doğru yap', 'Get 9 correct in a 10-box game'],
+    perfectName: ['Kusursuz', 'Flawless'],
+    perfectDetail: ['10 kutuluk bir oyunda 10/10 yap', 'Get 10/10 in a 10-box game'],
+    easyPerfect: ['İlk Adım', 'First Steps'],
+    easyPerfectDetail: ['Kolay modda 6/6 yap', 'Get 6/6 in Easy mode'],
+    timedPerfect: ['Şimşek', 'Lightning'],
+    timedPerfectDetail: ['Zamana Karşı modunda 10/10 yap', 'Get 10/10 in Timed mode'],
+    dailyPerfect: ['Günün Yıldızı', 'Star of the Day'],
+    dailyPerfectDetail: ["Günün Oyunu'nda 10/10 yap", 'Get 10/10 in the Daily Game'],
+    dailyStreak3: ['Alışkanlık', 'Habit'],
+    dailyStreak3Detail: ["Günün Oyunu'nu 3 gün üst üste oyna", 'Play the Daily Game 3 days in a row'],
+    dailyStreak7: ['Tam Hafta', 'Full Week'],
+    dailyStreak7Detail: ["Günün Oyunu'nu 7 gün üst üste oyna", 'Play the Daily Game 7 days in a row'],
+    tenGames: ['Bir Tur Daha', 'One More Round'],
+    tenGamesDetail: ['10 oyun bitir', 'Finish 10 games'],
+    hundredGames: ['Vazgeçmem', 'Never Give Up'],
+    hundredGamesDetail: ['100 oyun bitir', 'Finish 100 games'],
+  };
+
+  const LANGUAGES = { tr: 'Türkçe', en: 'English' };
+
+  /** `t('box', 3)` biçiminde çağrılan çeviri işlevi. */
+  function translator(language) {
+    const column = language === 'tr' ? 0 : 1;
+    return (key, ...values) => {
+      if (!TEXT[key]) throw new Error('Eksik metin: ' + key);
+      return TEXT[key][column].replace(/\{(\d)\}/g, (_, i) => values[i]);
+    };
+  }
+
+  return { TEXT, LANGUAGES, translator };
+});
